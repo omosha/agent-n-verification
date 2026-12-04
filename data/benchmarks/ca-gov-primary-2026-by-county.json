@@ -1,0 +1,601 @@
+{
+ "_readme": "Governor June 2026 primary results by county, all 58 counties, 8 tracked candidates. Extracted directly from the official SoV PDF (19-gov.pdf) 2026-07-19; column-parse validated: summed totals consistent with certified statewide shares (Becerra 2,591,857 = 28.1% of contest votes; Villaraigosa 1.13%); Alameda/Becerra spot-checked verbatim vs PDF. Minor candidates not tracked \u2014 county shares should be computed over votes for these 8 + note the ~4% remainder.",
+ "provenance": {
+  "source": "CA SoS Statement of Vote, June 2, 2026 Primary \u2014 Governor by county",
+  "url": "https://elections.cdn.sos.ca.gov/sov/2026-primary/sov/19-gov.pdf",
+  "retrieved": "2026-07-19",
+  "locatedBy": "external LLM locator pass (URL verified before use)"
+ },
+ "summedTotals": {
+  "Xavier Becerra": 2591857,
+  "Steve Hilton": 2277318,
+  "Tom Steyer": 2110707,
+  "Chad Bianco": 941708,
+  "Katie Porter": 403908,
+  "Matt Mahan": 327537,
+  "Antonio Villaraigosa": 104107,
+  "Tony Thurmond": 63762
+ },
+ "counties": {
+  "Alameda": {
+   "Xavier Becerra": 131154,
+   "Katie Porter": 27417,
+   "Matt Mahan": 18259,
+   "Tom Steyer": 137325,
+   "Antonio Villaraigosa": 1805,
+   "Tony Thurmond": 4121,
+   "Steve Hilton": 54704,
+   "Chad Bianco": 13544
+  },
+  "Alpine": {
+   "Xavier Becerra": 98,
+   "Katie Porter": 40,
+   "Matt Mahan": 10,
+   "Tom Steyer": 147,
+   "Antonio Villaraigosa": 0,
+   "Tony Thurmond": 7,
+   "Steve Hilton": 106,
+   "Chad Bianco": 54
+  },
+  "Amador": {
+   "Xavier Becerra": 2439,
+   "Katie Porter": 474,
+   "Matt Mahan": 443,
+   "Tom Steyer": 2001,
+   "Antonio Villaraigosa": 45,
+   "Tony Thurmond": 91,
+   "Steve Hilton": 6455,
+   "Chad Bianco": 3414
+  },
+  "Butte": {
+   "Xavier Becerra": 10415,
+   "Katie Porter": 3073,
+   "Matt Mahan": 1692,
+   "Tom Steyer": 11748,
+   "Antonio Villaraigosa": 147,
+   "Tony Thurmond": 469,
+   "Steve Hilton": 19149,
+   "Chad Bianco": 11574
+  },
+  "Calaveras": {
+   "Xavier Becerra": 2665,
+   "Katie Porter": 454,
+   "Matt Mahan": 498,
+   "Tom Steyer": 2358,
+   "Antonio Villaraigosa": 40,
+   "Tony Thurmond": 79,
+   "Steve Hilton": 7227,
+   "Chad Bianco": 3798
+  },
+  "Colusa": {
+   "Xavier Becerra": 744,
+   "Katie Porter": 124,
+   "Matt Mahan": 96,
+   "Tom Steyer": 352,
+   "Antonio Villaraigosa": 32,
+   "Tony Thurmond": 22,
+   "Steve Hilton": 1500,
+   "Chad Bianco": 1272
+  },
+  "Contra Costa": {
+   "Xavier Becerra": 103572,
+   "Katie Porter": 17907,
+   "Matt Mahan": 14472,
+   "Tom Steyer": 82893,
+   "Antonio Villaraigosa": 1301,
+   "Tony Thurmond": 2862,
+   "Steve Hilton": 69900,
+   "Chad Bianco": 17694
+  },
+  "Del Norte": {
+   "Xavier Becerra": 909,
+   "Katie Porter": 367,
+   "Matt Mahan": 73,
+   "Tom Steyer": 1104,
+   "Antonio Villaraigosa": 20,
+   "Tony Thurmond": 68,
+   "Steve Hilton": 2352,
+   "Chad Bianco": 1072
+  },
+  "El Dorado": {
+   "Xavier Becerra": 13840,
+   "Katie Porter": 2511,
+   "Matt Mahan": 2300,
+   "Tom Steyer": 11726,
+   "Antonio Villaraigosa": 271,
+   "Tony Thurmond": 479,
+   "Steve Hilton": 30434,
+   "Chad Bianco": 11112
+  },
+  "Fresno": {
+   "Xavier Becerra": 41742,
+   "Katie Porter": 4814,
+   "Matt Mahan": 4189,
+   "Tom Steyer": 32415,
+   "Antonio Villaraigosa": 1427,
+   "Tony Thurmond": 1112,
+   "Steve Hilton": 65112,
+   "Chad Bianco": 21533
+  },
+  "Glenn": {
+   "Xavier Becerra": 769,
+   "Katie Porter": 127,
+   "Matt Mahan": 97,
+   "Tom Steyer": 722,
+   "Antonio Villaraigosa": 22,
+   "Tony Thurmond": 23,
+   "Steve Hilton": 2508,
+   "Chad Bianco": 1851
+  },
+  "Humboldt": {
+   "Xavier Becerra": 8554,
+   "Katie Porter": 2714,
+   "Matt Mahan": 558,
+   "Tom Steyer": 12798,
+   "Antonio Villaraigosa": 97,
+   "Tony Thurmond": 603,
+   "Steve Hilton": 8505,
+   "Chad Bianco": 4022
+  },
+  "Imperial": {
+   "Xavier Becerra": 6813,
+   "Katie Porter": 634,
+   "Matt Mahan": 164,
+   "Tom Steyer": 4547,
+   "Antonio Villaraigosa": 878,
+   "Tony Thurmond": 185,
+   "Steve Hilton": 4480,
+   "Chad Bianco": 5008
+  },
+  "Inyo": {
+   "Xavier Becerra": 1110,
+   "Katie Porter": 292,
+   "Matt Mahan": 173,
+   "Tom Steyer": 1094,
+   "Antonio Villaraigosa": 22,
+   "Tony Thurmond": 39,
+   "Steve Hilton": 1709,
+   "Chad Bianco": 1170
+  },
+  "Kern": {
+   "Xavier Becerra": 28810,
+   "Katie Porter": 3621,
+   "Matt Mahan": 1789,
+   "Tom Steyer": 20975,
+   "Antonio Villaraigosa": 1764,
+   "Tony Thurmond": 929,
+   "Steve Hilton": 51838,
+   "Chad Bianco": 29983
+  },
+  "Kings": {
+   "Xavier Becerra": 4055,
+   "Katie Porter": 539,
+   "Matt Mahan": 289,
+   "Tom Steyer": 2896,
+   "Antonio Villaraigosa": 184,
+   "Tony Thurmond": 130,
+   "Steve Hilton": 8012,
+   "Chad Bianco": 4738
+  },
+  "Lake": {
+   "Xavier Becerra": 3146,
+   "Katie Porter": 1230,
+   "Matt Mahan": 450,
+   "Tom Steyer": 3308,
+   "Antonio Villaraigosa": 40,
+   "Tony Thurmond": 99,
+   "Steve Hilton": 4761,
+   "Chad Bianco": 3025
+  },
+  "Lassen": {
+   "Xavier Becerra": 597,
+   "Katie Porter": 188,
+   "Matt Mahan": 67,
+   "Tom Steyer": 425,
+   "Antonio Villaraigosa": 12,
+   "Tony Thurmond": 78,
+   "Steve Hilton": 2389,
+   "Chad Bianco": 3193
+  },
+  "Los Angeles": {
+   "Xavier Becerra": 673713,
+   "Katie Porter": 89672,
+   "Matt Mahan": 70775,
+   "Tom Steyer": 549854,
+   "Antonio Villaraigosa": 54476,
+   "Tony Thurmond": 16646,
+   "Steve Hilton": 423480,
+   "Chad Bianco": 133508
+  },
+  "Madera": {
+   "Xavier Becerra": 6228,
+   "Katie Porter": 726,
+   "Matt Mahan": 561,
+   "Tom Steyer": 4700,
+   "Antonio Villaraigosa": 152,
+   "Tony Thurmond": 101,
+   "Steve Hilton": 13111,
+   "Chad Bianco": 5483
+  },
+  "Marin": {
+   "Xavier Becerra": 33521,
+   "Katie Porter": 7100,
+   "Matt Mahan": 5448,
+   "Tom Steyer": 36142,
+   "Antonio Villaraigosa": 294,
+   "Tony Thurmond": 438,
+   "Steve Hilton": 14653,
+   "Chad Bianco": 3154
+  },
+  "Mariposa": {
+   "Xavier Becerra": 1008,
+   "Katie Porter": 241,
+   "Matt Mahan": 142,
+   "Tom Steyer": 1086,
+   "Antonio Villaraigosa": 15,
+   "Tony Thurmond": 32,
+   "Steve Hilton": 2304,
+   "Chad Bianco": 1608
+  },
+  "Mendocino": {
+   "Xavier Becerra": 6006,
+   "Katie Porter": 1944,
+   "Matt Mahan": 635,
+   "Tom Steyer": 7591,
+   "Antonio Villaraigosa": 57,
+   "Tony Thurmond": 341,
+   "Steve Hilton": 5014,
+   "Chad Bianco": 3406
+  },
+  "Merced": {
+   "Xavier Becerra": 11528,
+   "Katie Porter": 1058,
+   "Matt Mahan": 946,
+   "Tom Steyer": 7925,
+   "Antonio Villaraigosa": 418,
+   "Tony Thurmond": 278,
+   "Steve Hilton": 13527,
+   "Chad Bianco": 7705
+  },
+  "Modoc": {
+   "Xavier Becerra": 202,
+   "Katie Porter": 83,
+   "Matt Mahan": 33,
+   "Tom Steyer": 284,
+   "Antonio Villaraigosa": 7,
+   "Tony Thurmond": 25,
+   "Steve Hilton": 1124,
+   "Chad Bianco": 817
+  },
+  "Mono": {
+   "Xavier Becerra": 989,
+   "Katie Porter": 201,
+   "Matt Mahan": 99,
+   "Tom Steyer": 759,
+   "Antonio Villaraigosa": 22,
+   "Tony Thurmond": 14,
+   "Steve Hilton": 978,
+   "Chad Bianco": 457
+  },
+  "Monterey": {
+   "Xavier Becerra": 25767,
+   "Katie Porter": 3071,
+   "Matt Mahan": 3212,
+   "Tom Steyer": 21751,
+   "Antonio Villaraigosa": 487,
+   "Tony Thurmond": 492,
+   "Steve Hilton": 18125,
+   "Chad Bianco": 7012
+  },
+  "Napa": {
+   "Xavier Becerra": 13187,
+   "Katie Porter": 3054,
+   "Matt Mahan": 1575,
+   "Tom Steyer": 9586,
+   "Antonio Villaraigosa": 186,
+   "Tony Thurmond": 216,
+   "Steve Hilton": 9524,
+   "Chad Bianco": 3023
+  },
+  "Nevada": {
+   "Xavier Becerra": 9827,
+   "Katie Porter": 1975,
+   "Matt Mahan": 1257,
+   "Tom Steyer": 10149,
+   "Antonio Villaraigosa": 86,
+   "Tony Thurmond": 344,
+   "Steve Hilton": 12899,
+   "Chad Bianco": 5225
+  },
+  "Orange": {
+   "Xavier Becerra": 192628,
+   "Katie Porter": 36800,
+   "Matt Mahan": 22063,
+   "Tom Steyer": 141455,
+   "Antonio Villaraigosa": 6983,
+   "Tony Thurmond": 3101,
+   "Steve Hilton": 281202,
+   "Chad Bianco": 80216
+  },
+  "Placer": {
+   "Xavier Becerra": 32964,
+   "Katie Porter": 4589,
+   "Matt Mahan": 5162,
+   "Tom Steyer": 22920,
+   "Antonio Villaraigosa": 413,
+   "Tony Thurmond": 801,
+   "Steve Hilton": 60211,
+   "Chad Bianco": 19945
+  },
+  "Plumas": {
+   "Xavier Becerra": 1168,
+   "Katie Porter": 297,
+   "Matt Mahan": 188,
+   "Tom Steyer": 1169,
+   "Antonio Villaraigosa": 28,
+   "Tony Thurmond": 48,
+   "Steve Hilton": 2197,
+   "Chad Bianco": 2053
+  },
+  "Riverside": {
+   "Xavier Becerra": 148253,
+   "Katie Porter": 15823,
+   "Matt Mahan": 8561,
+   "Tom Steyer": 90411,
+   "Antonio Villaraigosa": 6434,
+   "Tony Thurmond": 3326,
+   "Steve Hilton": 109465,
+   "Chad Bianco": 145327
+  },
+  "Sacramento": {
+   "Xavier Becerra": 124566,
+   "Katie Porter": 17636,
+   "Matt Mahan": 13737,
+   "Tom Steyer": 80174,
+   "Antonio Villaraigosa": 1759,
+   "Tony Thurmond": 4143,
+   "Steve Hilton": 104175,
+   "Chad Bianco": 34618
+  },
+  "San Benito": {
+   "Xavier Becerra": 4912,
+   "Katie Porter": 540,
+   "Matt Mahan": 628,
+   "Tom Steyer": 3212,
+   "Antonio Villaraigosa": 99,
+   "Tony Thurmond": 100,
+   "Steve Hilton": 4194,
+   "Chad Bianco": 2294
+  },
+  "San Bernardino": {
+   "Xavier Becerra": 104391,
+   "Katie Porter": 11987,
+   "Matt Mahan": 7361,
+   "Tom Steyer": 66225,
+   "Antonio Villaraigosa": 6695,
+   "Tony Thurmond": 2764,
+   "Steve Hilton": 99023,
+   "Chad Bianco": 84200
+  },
+  "San Diego": {
+   "Xavier Becerra": 227292,
+   "Katie Porter": 31965,
+   "Matt Mahan": 25683,
+   "Tom Steyer": 176656,
+   "Antonio Villaraigosa": 6613,
+   "Tony Thurmond": 5397,
+   "Steve Hilton": 248171,
+   "Chad Bianco": 69706
+  },
+  "San Francisco": {
+   "Xavier Becerra": 67287,
+   "Katie Porter": 22195,
+   "Matt Mahan": 28109,
+   "Tom Steyer": 104239,
+   "Antonio Villaraigosa": 888,
+   "Tony Thurmond": 1694,
+   "Steve Hilton": 24700,
+   "Chad Bianco": 4286
+  },
+  "San Joaquin": {
+   "Xavier Becerra": 34239,
+   "Katie Porter": 3807,
+   "Matt Mahan": 4436,
+   "Tom Steyer": 21627,
+   "Antonio Villaraigosa": 751,
+   "Tony Thurmond": 1216,
+   "Steve Hilton": 41810,
+   "Chad Bianco": 19599
+  },
+  "San Luis Obispo": {
+   "Xavier Becerra": 23873,
+   "Katie Porter": 4016,
+   "Matt Mahan": 3018,
+   "Tom Steyer": 21521,
+   "Antonio Villaraigosa": 288,
+   "Tony Thurmond": 470,
+   "Steve Hilton": 28517,
+   "Chad Bianco": 13605
+  },
+  "San Mateo": {
+   "Xavier Becerra": 64217,
+   "Katie Porter": 12961,
+   "Matt Mahan": 12556,
+   "Tom Steyer": 56894,
+   "Antonio Villaraigosa": 1055,
+   "Tony Thurmond": 1241,
+   "Steve Hilton": 36432,
+   "Chad Bianco": 6739
+  },
+  "Santa Barbara": {
+   "Xavier Becerra": 27032,
+   "Katie Porter": 3656,
+   "Matt Mahan": 2945,
+   "Tom Steyer": 32907,
+   "Antonio Villaraigosa": 819,
+   "Tony Thurmond": 572,
+   "Steve Hilton": 25636,
+   "Chad Bianco": 11673
+  },
+  "Santa Clara": {
+   "Xavier Becerra": 131481,
+   "Katie Porter": 19365,
+   "Matt Mahan": 35010,
+   "Tom Steyer": 105015,
+   "Antonio Villaraigosa": 1140,
+   "Tony Thurmond": 2001,
+   "Steve Hilton": 87781,
+   "Chad Bianco": 17727
+  },
+  "Santa Cruz": {
+   "Xavier Becerra": 28297,
+   "Katie Porter": 4199,
+   "Matt Mahan": 4187,
+   "Tom Steyer": 29385,
+   "Antonio Villaraigosa": 298,
+   "Tony Thurmond": 574,
+   "Steve Hilton": 12689,
+   "Chad Bianco": 4015
+  },
+  "Shasta": {
+   "Xavier Becerra": 6230,
+   "Katie Porter": 1648,
+   "Matt Mahan": 1225,
+   "Tom Steyer": 7235,
+   "Antonio Villaraigosa": 105,
+   "Tony Thurmond": 419,
+   "Steve Hilton": 22541,
+   "Chad Bianco": 12544
+  },
+  "Sierra": {
+   "Xavier Becerra": 162,
+   "Katie Porter": 51,
+   "Matt Mahan": 40,
+   "Tom Steyer": 184,
+   "Antonio Villaraigosa": 2,
+   "Tony Thurmond": 16,
+   "Steve Hilton": 426,
+   "Chad Bianco": 328
+  },
+  "Siskiyou": {
+   "Xavier Becerra": 2054,
+   "Katie Porter": 677,
+   "Matt Mahan": 215,
+   "Tom Steyer": 1983,
+   "Antonio Villaraigosa": 45,
+   "Tony Thurmond": 159,
+   "Steve Hilton": 4698,
+   "Chad Bianco": 3427
+  },
+  "Solano": {
+   "Xavier Becerra": 31987,
+   "Katie Porter": 4689,
+   "Matt Mahan": 3363,
+   "Tom Steyer": 22970,
+   "Antonio Villaraigosa": 418,
+   "Tony Thurmond": 1202,
+   "Steve Hilton": 27268,
+   "Chad Bianco": 10966
+  },
+  "Sonoma": {
+   "Xavier Becerra": 56948,
+   "Katie Porter": 12090,
+   "Matt Mahan": 5823,
+   "Tom Steyer": 48597,
+   "Antonio Villaraigosa": 688,
+   "Tony Thurmond": 1237,
+   "Steve Hilton": 28251,
+   "Chad Bianco": 12148
+  },
+  "Stanislaus": {
+   "Xavier Becerra": 25867,
+   "Katie Porter": 2655,
+   "Matt Mahan": 2526,
+   "Tom Steyer": 14032,
+   "Antonio Villaraigosa": 430,
+   "Tony Thurmond": 518,
+   "Steve Hilton": 34381,
+   "Chad Bianco": 17609
+  },
+  "Sutter": {
+   "Xavier Becerra": 4049,
+   "Katie Porter": 619,
+   "Matt Mahan": 417,
+   "Tom Steyer": 2441,
+   "Antonio Villaraigosa": 109,
+   "Tony Thurmond": 113,
+   "Steve Hilton": 8707,
+   "Chad Bianco": 5100
+  },
+  "Tehama": {
+   "Xavier Becerra": 1537,
+   "Katie Porter": 446,
+   "Matt Mahan": 355,
+   "Tom Steyer": 1907,
+   "Antonio Villaraigosa": 29,
+   "Tony Thurmond": 64,
+   "Steve Hilton": 6246,
+   "Chad Bianco": 5260
+  },
+  "Trinity": {
+   "Xavier Becerra": 577,
+   "Katie Porter": 202,
+   "Matt Mahan": 100,
+   "Tom Steyer": 693,
+   "Antonio Villaraigosa": 3,
+   "Tony Thurmond": 41,
+   "Steve Hilton": 1150,
+   "Chad Bianco": 727
+  },
+  "Tulare": {
+   "Xavier Becerra": 15146,
+   "Katie Porter": 1377,
+   "Matt Mahan": 1012,
+   "Tom Steyer": 9316,
+   "Antonio Villaraigosa": 596,
+   "Tony Thurmond": 288,
+   "Steve Hilton": 26982,
+   "Chad Bianco": 14139
+  },
+  "Tuolumne": {
+   "Xavier Becerra": 3321,
+   "Katie Porter": 669,
+   "Matt Mahan": 629,
+   "Tom Steyer": 2987,
+   "Antonio Villaraigosa": 58,
+   "Tony Thurmond": 127,
+   "Steve Hilton": 7663,
+   "Chad Bianco": 3937
+  },
+  "Ventura": {
+   "Xavier Becerra": 64538,
+   "Katie Porter": 8800,
+   "Matt Mahan": 5682,
+   "Tom Steyer": 48858,
+   "Antonio Villaraigosa": 2702,
+   "Tony Thurmond": 1198,
+   "Steve Hilton": 69766,
+   "Chad Bianco": 20902
+  },
+  "Yolo": {
+   "Xavier Becerra": 20305,
+   "Katie Porter": 3964,
+   "Matt Mahan": 1917,
+   "Tom Steyer": 15055,
+   "Antonio Villaraigosa": 299,
+   "Tony Thurmond": 488,
+   "Steve Hilton": 11610,
+   "Chad Bianco": 4372
+  },
+  "Yuba": {
+   "Xavier Becerra": 3128,
+   "Katie Porter": 534,
+   "Matt Mahan": 287,
+   "Tom Steyer": 1978,
+   "Antonio Villaraigosa": 53,
+   "Tony Thurmond": 121,
+   "Steve Hilton": 5546,
+   "Chad Bianco": 4791
+  }
+ }
+}

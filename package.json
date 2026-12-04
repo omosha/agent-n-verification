@@ -1,0 +1,19 @@
+{
+  "name": "agent-n-validation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reproducible validation of Agent-N's election-forecasting method (public data only).",
+  "scripts": {
+    "validate:generals": "tsx scripts/demos/governor-general-multicycle-retrodiction.ts",
+    "validate:forward": "tsx scripts/demos/retrodiction-vs-forward-demo.ts",
+    "validate:portfolio": "tsx scripts/portfolio-cross-race-test.ts",
+    "validate:sealed": "tsx scripts/demos/governor-general-sealed-forecast.ts",
+    "validate:coupling": "tsx scripts/counterfactual/coupling-stress-test.ts",
+    "validate:coupling-real": "tsx scripts/counterfactual/coupling-stress-test.ts data/counterfactual/ckpt-ca-gov-general-2026-wildfire-climate-salience-d8.jsonl",
+    "validate:washout": "tsx scripts/market-backtest/statewide-vs-poll-check.ts",
+    "validate:baseline": "tsx scripts/demos/governor-baseline-comparison.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0"
+  }
+}

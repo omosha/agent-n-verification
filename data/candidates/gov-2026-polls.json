@@ -1,0 +1,14 @@
+{
+  "_readme": "Pre-primary statewide poll for the 2026 CA Governor primary — a genuine PRE-ELECTION fundamental (candidate standing before any votes), used to SEED candidate appeal in the forward-capable model. Source: Emerson College Polling final poll, fielded May 27-28 2026 (the primary was June 2). This is what a forward forecast has available; it does NOT use the outcome. For reference the poll was accurate: it had Becerra 28 / Steyer 22 / Hilton 21 vs certified 28.1 / 22.8 / 24.7 (it under-read Hilton's late R surge by ~4pp — an honest limit: the forecast is only as good as the poll).",
+  "provenance": { "source": "Emerson College Polling", "url": "https://emersoncollegepolling.com/california-2026-poll-becerra-continues-to-surge-steyer-and-hilton-compete-for-second-spot/", "fielded": "2026-05-27/28", "note": "Villaraigosa & Thurmond not separately reported (~1% each); assigned 0.015." },
+  "pollShare": {
+    "Xavier Becerra": 0.28,
+    "Tom Steyer": 0.22,
+    "Steve Hilton": 0.21,
+    "Chad Bianco": 0.12,
+    "Katie Porter": 0.05,
+    "Matt Mahan": 0.05,
+    "Antonio Villaraigosa": 0.015,
+    "Tony Thurmond": 0.015
+  }
+}

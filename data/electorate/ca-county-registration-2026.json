@@ -1,0 +1,415 @@
+{
+  "Alameda": {
+    "registered": 971194,
+    "dem": 560062,
+    "rep": 116840,
+    "demPct": 0.5767,
+    "repPct": 0.1203
+  },
+  "Alpine": {
+    "registered": 930,
+    "dem": 390,
+    "rep": 221,
+    "demPct": 0.4194,
+    "repPct": 0.2376
+  },
+  "Amador": {
+    "registered": 26957,
+    "dem": 6654,
+    "rep": 13371,
+    "demPct": 0.2468,
+    "repPct": 0.496
+  },
+  "Calaveras": {
+    "registered": 32819,
+    "dem": 7844,
+    "rep": 16106,
+    "demPct": 0.239,
+    "repPct": 0.4908
+  },
+  "Colusa": {
+    "registered": 10814,
+    "dem": 3306,
+    "rep": 4398,
+    "demPct": 0.3057,
+    "repPct": 0.4067
+  },
+  "Contra Costa": {
+    "registered": 731497,
+    "dem": 377850,
+    "rep": 140913,
+    "demPct": 0.5165,
+    "repPct": 0.1926
+  },
+  "Del Norte": {
+    "registered": 15124,
+    "dem": 4289,
+    "rep": 6212,
+    "demPct": 0.2836,
+    "repPct": 0.4107
+  },
+  "El Dorado": {
+    "registered": 137636,
+    "dem": 40680,
+    "rep": 57836,
+    "demPct": 0.2956,
+    "repPct": 0.4202
+  },
+  "Fresno": {
+    "registered": 527472,
+    "dem": 195390,
+    "rep": 172987,
+    "demPct": 0.3704,
+    "repPct": 0.328
+  },
+  "Humboldt": {
+    "registered": 85320,
+    "dem": 38404,
+    "rep": 20875,
+    "demPct": 0.4501,
+    "repPct": 0.2447
+  },
+  "Imperial": {
+    "registered": 93705,
+    "dem": 40788,
+    "rep": 22942,
+    "demPct": 0.4353,
+    "repPct": 0.2448
+  },
+  "Inyo": {
+    "registered": 10856,
+    "dem": 3621,
+    "rep": 4157,
+    "demPct": 0.3335,
+    "repPct": 0.3829
+  },
+  "Kern": {
+    "registered": 462981,
+    "dem": 155589,
+    "rep": 171770,
+    "demPct": 0.3361,
+    "repPct": 0.371
+  },
+  "Los Angeles": {
+    "registered": 5898798,
+    "dem": 3008653,
+    "rep": 1100408,
+    "demPct": 0.51,
+    "repPct": 0.1865
+  },
+  "Madera": {
+    "registered": 82440,
+    "dem": 25588,
+    "rep": 32333,
+    "demPct": 0.3104,
+    "repPct": 0.3922
+  },
+  "Marin": {
+    "registered": 173132,
+    "dem": 106589,
+    "rep": 21588,
+    "demPct": 0.6157,
+    "repPct": 0.1247
+  },
+  "Mariposa": {
+    "registered": 11737,
+    "dem": 3064,
+    "rep": 5585,
+    "demPct": 0.2611,
+    "repPct": 0.4758
+  },
+  "Mendocino": {
+    "registered": 53919,
+    "dem": 24754,
+    "rep": 12730,
+    "demPct": 0.4591,
+    "repPct": 0.2361
+  },
+  "Merced": {
+    "registered": 136275,
+    "dem": 53767,
+    "rep": 40999,
+    "demPct": 0.3945,
+    "repPct": 0.3009
+  },
+  "Modoc": {
+    "registered": 5395,
+    "dem": 960,
+    "rep": 3025,
+    "demPct": 0.1779,
+    "repPct": 0.5607
+  },
+  "Mono": {
+    "registered": 7998,
+    "dem": 3176,
+    "rep": 2325,
+    "demPct": 0.3971,
+    "repPct": 0.2907
+  },
+  "Monterey": {
+    "registered": 218662,
+    "dem": 108973,
+    "rep": 45722,
+    "demPct": 0.4984,
+    "repPct": 0.2091
+  },
+  "Napa": {
+    "registered": 85945,
+    "dem": 42979,
+    "rep": 19071,
+    "demPct": 0.5001,
+    "repPct": 0.2219
+  },
+  "Nevada": {
+    "registered": 75951,
+    "dem": 29405,
+    "rep": 24826,
+    "demPct": 0.3872,
+    "repPct": 0.3269
+  },
+  "Orange": {
+    "registered": 1907785,
+    "dem": 694281,
+    "rep": 644439,
+    "demPct": 0.3639,
+    "repPct": 0.3378
+  },
+  "Placer": {
+    "registered": 298455,
+    "dem": 92597,
+    "rep": 121767,
+    "demPct": 0.3103,
+    "repPct": 0.408
+  },
+  "Plumas": {
+    "registered": 13170,
+    "dem": 3553,
+    "rep": 5962,
+    "demPct": 0.2698,
+    "repPct": 0.4527
+  },
+  "Riverside": {
+    "registered": 1436557,
+    "dem": 547472,
+    "rep": 459946,
+    "demPct": 0.3811,
+    "repPct": 0.3202
+  },
+  "Sacramento": {
+    "registered": 918376,
+    "dem": 405384,
+    "rep": 233179,
+    "demPct": 0.4414,
+    "repPct": 0.2539
+  },
+  "San Benito": {
+    "registered": 39904,
+    "dem": 18083,
+    "rep": 11325,
+    "demPct": 0.4532,
+    "repPct": 0.2838
+  },
+  "San Bernardino": {
+    "registered": 1234458,
+    "dem": 477674,
+    "rep": 376756,
+    "demPct": 0.387,
+    "repPct": 0.3052
+  },
+  "San Diego": {
+    "registered": 2022963,
+    "dem": 819433,
+    "rep": 555159,
+    "demPct": 0.4051,
+    "repPct": 0.2744
+  },
+  "San Francisco": {
+    "registered": 533629,
+    "dem": 332070,
+    "rep": 40716,
+    "demPct": 0.6223,
+    "repPct": 0.0763
+  },
+  "San Joaquin": {
+    "registered": 410510,
+    "dem": 166706,
+    "rep": 121989,
+    "demPct": 0.4061,
+    "repPct": 0.2972
+  },
+  "San Luis Obispo": {
+    "registered": 181687,
+    "dem": 69558,
+    "rep": 63161,
+    "demPct": 0.3828,
+    "repPct": 0.3476
+  },
+  "San Mateo": {
+    "registered": 447306,
+    "dem": 245153,
+    "rep": 66295,
+    "demPct": 0.5481,
+    "repPct": 0.1482
+  },
+  "Santa Barbara": {
+    "registered": 250289,
+    "dem": 115685,
+    "rep": 62064,
+    "demPct": 0.4622,
+    "repPct": 0.248
+  },
+  "Santa Clara": {
+    "registered": 1075142,
+    "dem": 533612,
+    "rep": 185800,
+    "demPct": 0.4963,
+    "repPct": 0.1728
+  },
+  "Santa Cruz": {
+    "registered": 173653,
+    "dem": 101492,
+    "rep": 25111,
+    "demPct": 0.5845,
+    "repPct": 0.1446
+  },
+  "Shasta": {
+    "registered": 116404,
+    "dem": 24488,
+    "rep": 60297,
+    "demPct": 0.2104,
+    "repPct": 0.518
+  },
+  "Sierra": {
+    "registered": 2167,
+    "dem": 538,
+    "rep": 1022,
+    "demPct": 0.2483,
+    "repPct": 0.4716
+  },
+  "Siskiyou": {
+    "registered": 27555,
+    "dem": 7489,
+    "rep": 11986,
+    "demPct": 0.2718,
+    "repPct": 0.435
+  },
+  "Solano": {
+    "registered": 275476,
+    "dem": 129137,
+    "rep": 65413,
+    "demPct": 0.4688,
+    "repPct": 0.2375
+  },
+  "Sonoma": {
+    "registered": 320619,
+    "dem": 177147,
+    "rep": 58844,
+    "demPct": 0.5525,
+    "repPct": 0.1835
+  },
+  "Stanislaus": {
+    "registered": 300132,
+    "dem": 108114,
+    "rep": 107492,
+    "demPct": 0.3602,
+    "repPct": 0.3581
+  },
+  "Sutter": {
+    "registered": 55432,
+    "dem": 16044,
+    "rep": 23192,
+    "demPct": 0.2894,
+    "repPct": 0.4184
+  },
+  "Tehama": {
+    "registered": 37266,
+    "dem": 8142,
+    "rep": 18746,
+    "demPct": 0.2185,
+    "repPct": 0.503
+  },
+  "Tulare": {
+    "registered": 226950,
+    "dem": 71548,
+    "rep": 85918,
+    "demPct": 0.3153,
+    "repPct": 0.3786
+  },
+  "Tuolumne": {
+    "registered": 35571,
+    "dem": 9682,
+    "rep": 16539,
+    "demPct": 0.2722,
+    "repPct": 0.465
+  },
+  "Ventura": {
+    "registered": 525292,
+    "dem": 223379,
+    "rep": 151858,
+    "demPct": 0.4252,
+    "repPct": 0.2891
+  },
+  "Yolo": {
+    "registered": 122669,
+    "dem": 61318,
+    "rep": 25174,
+    "demPct": 0.4999,
+    "repPct": 0.2052
+  },
+  "Yuba": {
+    "registered": 46587,
+    "dem": 12831,
+    "rep": 19002,
+    "demPct": 0.2754,
+    "repPct": 0.4079
+  },
+  "State Total": {
+    "registered": 23155447,
+    "dem": 10397692,
+    "rep": 5779786,
+    "demPct": 0.449,
+    "repPct": 0.2496
+  },
+  "Butte": {
+    "registered": 127369,
+    "dem": 42285,
+    "rep": 48036,
+    "demPct": 0.332,
+    "repPct": 0.3771
+  },
+  "Glenn": {
+    "registered": 14165,
+    "dem": 3769,
+    "rep": 6688,
+    "demPct": 0.2661,
+    "repPct": 0.4721
+  },
+  "Kings": {
+    "registered": 59924,
+    "dem": 18443,
+    "rep": 24410,
+    "demPct": 0.3079,
+    "repPct": 0.4074
+  },
+  "Lake": {
+    "registered": 37569,
+    "dem": 13270,
+    "rep": 12451,
+    "demPct": 0.3532,
+    "repPct": 0.3314
+  },
+  "Lassen": {
+    "registered": 15369,
+    "dem": 2395,
+    "rep": 8902,
+    "demPct": 0.1558,
+    "repPct": 0.5792
+  },
+  "Trinity": {
+    "registered": 7490,
+    "dem": 2145,
+    "rep": 2907,
+    "demPct": 0.2864,
+    "repPct": 0.3881
+  }
+}

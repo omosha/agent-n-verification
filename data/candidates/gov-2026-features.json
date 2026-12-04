@@ -1,0 +1,14 @@
+{
+  "_readme": "SOURCED feature set for the 2026 CA Governor primary — awareness + content inputs for the candidate-info layer. Money from Cal-Access (F460 thru 2026-05-16, traceable to filing IDs). Office/background sourced from CalMatters + ABC7 (2026-07). officeScope = jurisdiction of highest relevant office = a NAME-ID proxy run through the SAME common awareness function as every race (statewide/federal office → known statewide; local office → known only in that area; none → awareness is spend-driven). Nothing from model memory. Home omitted (statewide race; Cal-Access 'city' is the committee address, unreliable) — awareness for a statewide race is spend + statewide prominence.",
+  "provenance": { "money": "CA SoS Cal-Access F460 thru 2026-05-16", "office": ["calmatters.org", "abc7.com/ballotpedia"], "assembled": "2026-07-20" },
+  "candidates": {
+    "Xavier Becerra":       { "party": "D", "homeCity": null, "homeCounty": null, "currentOffice": "Former US HHS Secretary and California Attorney General", "officeScope": "state", "raisedYTD": 6051826, "endCash": 793630 },
+    "Tom Steyer":           { "party": "D", "homeCity": null, "homeCounty": null, "currentOffice": "Billionaire investor; former presidential candidate; no elected office", "officeScope": "none", "raisedYTD": 164592445, "endCash": 1286407 },
+    "Katie Porter":         { "party": "D", "homeCity": null, "homeCounty": null, "currentOffice": "Former US Representative (Orange County)", "officeScope": "state", "raisedYTD": 4206459, "endCash": 764830 },
+    "Matt Mahan":           { "party": "D", "homeCity": "San Jose", "homeCounty": "Santa Clara", "currentOffice": "Mayor of San Jose", "officeScope": "city", "raisedYTD": 15023793, "endCash": 5019386 },
+    "Tony Thurmond":        { "party": "D", "homeCity": null, "homeCounty": null, "currentOffice": "California State Superintendent of Public Instruction", "officeScope": "state", "raisedYTD": 116089, "endCash": 152962 },
+    "Antonio Villaraigosa": { "party": "D", "homeCity": null, "homeCounty": null, "currentOffice": "Former Los Angeles Mayor and Assembly Speaker", "officeScope": "state", "raisedYTD": 893376, "endCash": 1185941 },
+    "Steve Hilton":         { "party": "R", "homeCity": null, "homeCounty": null, "currentOffice": "Fox News contributor; former UK government adviser; no elected office", "officeScope": "none", "raisedYTD": 7332985, "endCash": 1724547 },
+    "Chad Bianco":          { "party": "R", "homeCity": "Riverside", "homeCounty": "Riverside", "currentOffice": "Riverside County Sheriff", "officeScope": "county", "raisedYTD": 2295579, "endCash": 952192 }
+  }
+}

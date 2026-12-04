@@ -1,0 +1,100 @@
+{
+  "_sealed": "CA Governor GENERAL 2026 — pre-registered forward county forecast. NO post-hoc edits after the witnessed seal timestamp.",
+  "race": "ca-gov-general-2026",
+  "candidates": [
+    "Xavier Becerra",
+    "Steve Hilton"
+  ],
+  "resolveBy": "2026-11-03",
+  "producedInputsFrozen": {
+    "seedPoll": {
+      "Xavier Becerra": 0.55,
+      "Steve Hilton": 0.37
+    },
+    "pollMeta": {
+      "source": "UC Berkeley IGS",
+      "field": "2026-08-13",
+      "type": "likely voters (n=2310, ±2.5)",
+      "note": "most recent LV poll; PPIC Jul LV had 61/36 — consensus Becerra +18..+25",
+      "url": "https://www.270towin.com/2026-governor-election/california"
+    },
+    "structure": {
+      "bPool": 2.905,
+      "incD": -0.04,
+      "bachD": 0.094,
+      "incR": 0.04,
+      "bachR": -0.094
+    }
+  },
+  "gradedClaim": {
+    "primary": "Spearman + MAE of predicted vs certified county Becerra−Hilton margin across 58 counties (of 58; 0 pending registration data)",
+    "disclosedNonClaim": "statewide topline ≈ seed poll; NO who-wins edge claimed"
+  },
+  "noLeakage": "no outcome enters this file; graded only after Nov 3 against certified county results",
+  "sealedAt": null,
+  "witness": "Brant (timestamp at seal)",
+  "statewide": {
+    "Becerra": 0.5978260869565216,
+    "Hilton": 0.4021739130434784
+  },
+  "countyMargins": {
+    "San Francisco": 0.671,
+    "Marin": 0.6051,
+    "Alameda": 0.5735,
+    "Santa Cruz": 0.5313,
+    "San Mateo": 0.49,
+    "Santa Clara": 0.4182,
+    "Sonoma": 0.4175,
+    "Yolo": 0.4139,
+    "Contra Costa": 0.392,
+    "Los Angeles": 0.3714,
+    "Napa": 0.3204,
+    "Monterey": 0.302,
+    "Humboldt": 0.2648,
+    "Santa Barbara": 0.2286,
+    "Sacramento": 0.1907,
+    "Solano": 0.1853,
+    "Mendocino": 0.1787,
+    "San Diego": 0.1483,
+    "Alpine": 0.1375,
+    "Ventura": 0.1092,
+    "Imperial": 0.0957,
+    "San Benito": 0.0895,
+    "Nevada": 0.0482,
+    "Mono": 0.0288,
+    "San Luis Obispo": 0.0175,
+    "Orange": -0.0076,
+    "San Joaquin": -0.0156,
+    "San Bernardino": -0.0453,
+    "Riverside": -0.0638,
+    "Fresno": -0.0755,
+    "Merced": -0.0768,
+    "Lake": -0.1112,
+    "Butte": -0.1557,
+    "Stanislaus": -0.168,
+    "Placer": -0.1848,
+    "Inyo": -0.195,
+    "Kern": -0.2322,
+    "El Dorado": -0.2427,
+    "Tulare": -0.28,
+    "Del Norte": -0.2853,
+    "Madera": -0.3153,
+    "Colusa": -0.3165,
+    "Trinity": -0.3174,
+    "Siskiyou": -0.3328,
+    "Sierra": -0.3485,
+    "Kings": -0.3503,
+    "Plumas": -0.358,
+    "Sutter": -0.3603,
+    "Yuba": -0.3647,
+    "Tuolumne": -0.3849,
+    "Mariposa": -0.4116,
+    "Glenn": -0.4464,
+    "Amador": -0.4524,
+    "Calaveras": -0.4554,
+    "Tehama": -0.5329,
+    "Shasta": -0.5391,
+    "Modoc": -0.5816,
+    "Lassen": -0.6193
+  }
+}
